@@ -1,4 +1,4 @@
-package aftersite.content;
+package aftersite.contents;
 
 import arc.graphics.Color;
 import arc.math.Mathf;
