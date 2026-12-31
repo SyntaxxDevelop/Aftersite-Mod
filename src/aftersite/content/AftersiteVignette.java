@@ -14,7 +14,7 @@ import mindustry.Vars;
 import mindustry.game.EventType.ClientLoadEvent;
 
 public class AftersiteVignette{
-    static final float strength = 0.75f; // 0 = off, 1 = black corners
+    static final float strength = 0.75f;
 
     public static void load(){
         Events.on(ClientLoadEvent.class, ev -> {
