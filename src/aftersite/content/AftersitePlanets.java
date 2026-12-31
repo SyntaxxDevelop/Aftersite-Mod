@@ -17,10 +17,6 @@ public class AftersitePlanets{
             localizedName = "Valris";
             alwaysUnlocked = true;
             accessible = true;
-            ambientMusic = arc.struct.Seq.with(
-            mindustry.Vars.tree.loadMusic("grey-painted-hell"));
-            darkMusic = arc.struct.Seq.with(
-            mindustry.Vars.tree.loadMusic("hypersteria"));
             defaultCore = Blocks.core-spawnitation;
             iconColor = Color.valueOf("9a9a9a");
             atmosphereColor = Color.valueOf("6e6e6e");
