@@ -20,10 +20,10 @@ public class ValrisGenerator extends PlanetGenerator {
     }
 
     @Override
-    public Color getColor(Vec3 position) {
+    public void getColor(Vec3 position, Color out) {
         float h = getHeight(position);
-        if (h < 0.35f) return Color.valueOf("464a50");
-        if (h < 0.65f) return Color.valueOf("6b7078");
-        return Color.valueOf("949aa3");
+        if (h < 0.35f) out.set(Color.valueOf("464a50"));
+        else if (h < 0.65f) out.set(Color.valueOf("6b7078"));
+        else out.set(Color.valueOf("949aa3"));
     }
 }
