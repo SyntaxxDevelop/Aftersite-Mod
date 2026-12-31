@@ -19,17 +19,18 @@ public class AftersitePower{
                 AftersiteItems.trueScrap, 60, AftersiteItems.anchatite, 20));
             localizedName = "Anchatite Dynamo";
             size = 2;
-            powerProduction = 2f; // 120 power/s
-            itemDuration = 180f;  // 1 Anchatite per 3s
+            powerProduction = 2f;
+            itemDuration = 180f;
             consumeItem(AftersiteItems.anchatite);
         }};
 
         powerPole = new PowerNode("power-pole"){{
-    requirements(Category.power, ItemStack.with(AftersiteItems.trueScrap, 5));
-    localizedName = "Power Pole";
-    maxNodes = 3;
-    laserRange = 15f;
-}};
+            requirements(Category.power, ItemStack.with(AftersiteItems.trueScrap, 5));
+            localizedName = "Power Pole";
+            maxNodes = 3;
+            laserRange = 15f;
+        }};
+    }
 
     public static class Dynamo extends ConsumeGenerator{
         public Dynamo(String name){
@@ -37,7 +38,7 @@ public class AftersitePower{
         }
 
         public class DynamoBuild extends ConsumeGeneratorBuild{
-            float charge; // 0 to 1
+            float charge;
 
             @Override
             public void updateTile(){
