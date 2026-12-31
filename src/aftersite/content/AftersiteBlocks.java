@@ -1,4 +1,4 @@
-package aftersite.contents;
+package aftersite.content;
 
 import mindustry.world.Block;
 import mindustry.world.blocks.environment.OreBlock;
