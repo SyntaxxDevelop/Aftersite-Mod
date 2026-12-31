@@ -1,7 +1,7 @@
 package aftersite;
 
 import aftersite.content.AftersiteBlocks;
-import aftersite.ckntent.AftersiteMachine;
+import aftersite.ckntent.AftersiteMachines;
 import aftersite.content.AftersiteItems;
 import aftersite.content.AftersiteCore;
 import aftersite.content.AftersitePlanets;
@@ -14,10 +14,10 @@ public class AftersiteMod extends Mod {
     public void loadContent() {
         AftersiteItems.load();
         AftersiteBlocks.load();
+        AftersiteMachines.load();
         AftersiteCore.load();
         AftersitePlanets.load();
         AftersiteVignette.load();
         AftersiteTechTree.load();
-        AftersiteMachine.load();
     }
 }
