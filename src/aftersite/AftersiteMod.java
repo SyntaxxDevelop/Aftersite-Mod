@@ -1,7 +1,7 @@
 package aftersite;
 
 import aftersite.content.AftersiteBlocks;
-import aftersite.ckntent.AftersiteMachines;
+import aftersite.content.AftersiteMachines;
 import aftersite.content.AftersiteItems;
 import aftersite.content.AftersiteCore;
 import aftersite.content.AftersitePlanets;
@@ -12,9 +12,9 @@ import mindustry.mod.Mod;
 public class AftersiteMod extends Mod {
     @Override
     public void loadContent() {
-        AftersiteItems.load();
         AftersiteBlocks.load();
         AftersiteMachines.load();
+        AfteriteItems.load();
         AftersiteCore.load();
         AftersitePlanets.load();
         AftersiteVignette.load();
