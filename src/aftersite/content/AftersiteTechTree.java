@@ -15,6 +15,10 @@ public class AftersiteTechTree{
                 ItemStack.with(AftersiteItems.trueScrap, 35), () -> {});
 
             TechTree.nodeProduce(AftersiteItems.trueScrap, () -> {
+                TechTree.node(AftersiteCrafting.anchatiteMelter, mindustry.type.ItemStack.with(
+    AftersiteItems.trueScrap, 40, AftersiteItems.cinder, 20), () -> {
+    TechTree.nodeProduce(AftersiteCrafting.anchatite, () -> {});
+});
                 TechTree.nodeProduce(Items.coal, () -> {});
                 TechTree.nodeProduce(AftersiteItems.cinder, () -> {});
                 TechTree.nodeProduce(AftersiteItems.dross, () -> {});
