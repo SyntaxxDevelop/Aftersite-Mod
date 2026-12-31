@@ -1,18 +1,12 @@
 package aftersite.content;
 
 import arc.graphics.Color;
-import arc.math.Mathf;
 import arc.math.geom.Vec3;
-import arc.util.noise.Simplex;
-import mindustry.content.Blocks;
 import mindustry.content.Planets;
 import mindustry.game.Team;
 import mindustry.graphics.g3d.HexMesh;
-import mindustry.maps.generators.PlanetGenerator;
+import mindustry.maps.generators.SerpuloPlanetGenerator;
 import mindustry.type.Planet;
-import mindustry.type.Sector;
-import mindustry.world.Tile;
-import mindustry.world.Tiles;
 import mindustry.world.meta.Env;
 
 public class AftersitePlanets {
@@ -52,52 +46,13 @@ public class AftersitePlanets {
         }};
     }
 
-    public static class ValrisGenerator extends PlanetGenerator {
-        @Override
-        public float getHeight(Vec3 position) {
-            float n = Simplex.noise3d(seed, 4, 0.55f, 1.4f, position.x, position.y, position.z);
-            return Mathf.clamp(n * 0.6f + 0.5f, 0f, 1f);
-        }
-
+    public static class ValrisGenerator extends SerpuloPlanetGenerator {
         @Override
         public Color getColor(Vec3 position) {
-            float h = getHeight(position);
+            float h = rawHeight(position);
             if (h < 0.35f) return Color.valueOf("464a50");
             if (h < 0.65f) return Color.valueOf("6b7078");
             return Color.valueOf("949aa3");
         }
-
-        @Override
-        public void generate(Tiles tiles, Sector sector) {
-            int w = tiles.width;
-            int h = tiles.height;
-
-            for (int x = 0; x < w; x++) {
-                for (int y = 0; y < h; y++) {
-                    float elev = Simplex.noise2d(seed, 4, 0.5f, 1f / 32f, x, y);
-                    float oreNoise = Simplex.noise2d(seed + 99, 3, 0.5f, 1f / 14f, x, y);
-
-                    Tile tile = tiles.getn(x, y);
-                    if (elev > 0.32f) {
-                        tile.setFloor(Blocks.stoneWall.asFloor());
-                    } else if (elev < -0.25f) {
-                        tile.setFloor(Blocks.darksand.asFloor());
-                    } else {
-                        tile.setFloor(Blocks.stone.asFloor());
-                    }
-
-                    if (tile.block() == Blocks.air) {
-                        if (oreNoise > 0.52f) {
-                            tile.setOverlay(AftersiteBlocks.oreCinder);
-                        } else if (oreNoise > 0.32f) {
-                            tile.setOverlay(AftersiteBlocks.oreDross);
-                        } else if (oreNoise > 0.12f) {
-                            tile.setOverlay(AftersiteBlocks.oreTrueScrap);
-                        }
-                    }
-                }
-            }
-        }
     }
 }
-
