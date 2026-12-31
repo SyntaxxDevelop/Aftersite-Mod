@@ -2,8 +2,10 @@ package aftersite.content;
 
 import arc.graphics.Color;
 import mindustry.world.Block;
+import mindustry.world.blocks.environment.Floor;
 import mindustry.world.blocks.environment.OreBlock;
 import mindustry.world.blocks.environment.Prop;
+import mindustry.world.blocks.environment.StaticWall;
 
 public class AftersiteBlocks {
     public static Block oreTrueScrap, oreCinder, oreDross;
@@ -26,6 +28,11 @@ public class AftersiteBlocks {
             oreThreshold = 0.84f;
             oreScale = 25f;
         }};
+
+        Floor stone = new Floor("valris-stone", 3);
+        StaticWall stoneWall = new StaticWall("valris-stone-wall");
+        stoneWall.variants = 2;
+        stone.wall = stoneWall;
 
         crystal("crystal-red", "ff4d4d");
         crystal("crystal-blue", "4d9dff");
