@@ -1,8 +1,8 @@
 package aftersite;
 
-import aftersite.content.AftersiteBlocks;
-import aftersite.content.AftersiteItems;
-import aftersite.content.AftersitePlanets;
+import aftersite.contents.AftersiteBlocks;
+import aftersite.contents.AftersiteItems;
+import aftersite.contents.AftersitePlanets;
 import mindustry.mod.Mod;
 
 public class AftersiteMod extends Mod {
