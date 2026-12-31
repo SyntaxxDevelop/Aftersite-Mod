@@ -2,6 +2,7 @@ package aftersite;
 
 import aftersite.content.AftersiteBlocks;
 import aftersite.content.AftersiteMachines;
+import aftersite.content.AftersiteCrafter;
 import aftersite.content.AftersiteItems;
 import aftersite.content.AftersiteCore;
 import aftersite.content.AftersitePlanets;
@@ -15,6 +16,7 @@ public class AftersiteMod extends Mod {
         AftersiteItems.load();
         AftersiteBlocks.load();
         AftersiteMachines.load();
+        AftersiteCrafter.load();
         AftersiteCore.load();
         AftersitePlanets.load();
         AftersiteVignette.load();
