@@ -8,7 +8,7 @@ name: "aftersite"
 author: "Syntaxxdevelop"
 
 #the fully qualified main class of the mod
-main: "aftersite.AftersiteMod.java"
+main: "aftersite.AftersiteMod"
 
 #the mod description as seen in the mod dialog
 description: "Do not trust it."
