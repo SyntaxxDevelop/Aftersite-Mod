@@ -12,5 +12,6 @@ public class AftersiteMod extends Mod {
         AftersiteBlocks.load();
         AftersitePlanets.load();
         AftersiteCore.load();
+        AftersiteVignette.load();
     }
 }
