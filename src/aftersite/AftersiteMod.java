@@ -12,9 +12,9 @@ import mindustry.mod.Mod;
 public class AftersiteMod extends Mod {
     @Override
     public void loadContent() {
+        AftersiteItems.load();
         AftersiteBlocks.load();
         AftersiteMachines.load();
-        AfteriteItems.load();
         AftersiteCore.load();
         AftersitePlanets.load();
         AftersiteVignette.load();
