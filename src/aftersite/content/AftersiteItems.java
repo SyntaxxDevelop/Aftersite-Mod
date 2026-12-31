@@ -4,7 +4,7 @@ import arc.graphics.Color;
 import mindustry.type.Item;
 
 public class AftersiteItems {
-    public static Item trueScrap, cinder, dross;
+    public static Item trueScrap, cinder, dross, anchatite;
 
     public static void load() {
         trueScrap = new Item("true-scrap", Color.valueOf("8e949e")) {{
@@ -22,6 +22,11 @@ public class AftersiteItems {
         dross = new Item("dross", Color.valueOf("665e58")) {{
             cost = 0.9f;
             hardness = 1;
+        }};
+
+        anchatite = new Item("anchatite", Color.valueOf("9a9eaa")) {{
+            localizedName = "Anchatite";
+            cost = 1.2f;
         }};
     }
 }
