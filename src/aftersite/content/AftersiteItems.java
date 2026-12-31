@@ -1,4 +1,4 @@
-package aftersite.contents;
+package aftersite.content;
 
 import arc.graphics.Color;
 import mindustry.type.Item;
