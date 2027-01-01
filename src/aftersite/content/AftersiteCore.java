@@ -129,7 +129,6 @@ public class AftersiteCore{
             localizedName = "Spawnitation";
             unitType = spawnitation;
             size = 3;
-            landMusic = mindustry.Vars.tree.loadMusic("land-old");
             health = 1200;
             itemCapacity = 4000;
             unitCapModifier = 8;
