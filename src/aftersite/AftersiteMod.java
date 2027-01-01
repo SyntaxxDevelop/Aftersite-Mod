@@ -1,13 +1,13 @@
 package aftersite;
 
 import aftersite.content.AftersiteBlocks;
-// import aftersite.content.AftersiteMachines;
-// import aftersite.content.AftersiteCrafting;
-// import aftersite.content.AftersitePower;
+import aftersite.content.AftersiteMachines;
+import aftersite.content.AftersiteCrafting;
+import aftersite.content.AftersitePower;
 import aftersite.content.AftersiteItems;
 import aftersite.content.AftersiteCore;
 import aftersite.content.AftersitePlanets;
-// import aftersite.content.AftersiteTechTree;
+import aftersite.content.AftersiteTechTree;
 import mindustry.mod.Mod;
 
 public class AftersiteMod extends Mod {
