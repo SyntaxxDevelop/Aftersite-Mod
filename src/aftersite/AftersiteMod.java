@@ -8,7 +8,6 @@ import aftersite.content.AftersiteItems;
 import aftersite.content.AftersiteCore;
 import aftersite.content.AftersitePlanets;
 import aftersite.content.AftersiteTechTree;
-import aftersite.content.AftersiteVignette;
 import mindustry.mod.Mod;
 
 public class AftersiteMod extends Mod {
@@ -21,7 +20,6 @@ public class AftersiteMod extends Mod {
         AftersitePower.load();
         AftersiteCore.load();
         AftersitePlanets.load();
-        AftersiteVignette.load();
         AftersiteTechTree.load();
     }
 }
